@@ -1,0 +1,45 @@
+{
+  "model_type": "hist_gb",
+  "training_dataset": "combined_demand_training.csv",
+  "domains": [
+    "hotel",
+    "product",
+    "flight",
+    "travel_package"
+  ],
+  "training_samples": 8000,
+  "test_samples": 2000,
+  "random_seed": 42,
+  "sklearn_version": "1.9.0",
+  "training_time_seconds": 9.8243,
+  "metrics": {
+    "mae": 0.278,
+    "rmse": 0.423,
+    "r2_score": 0.9996
+  },
+  "features_numeric": [
+    "base_price",
+    "current_price",
+    "competitor_price",
+    "price_ratio",
+    "occupancy_rate",
+    "inventory_ratio",
+    "inventory_remaining",
+    "days_remaining",
+    "is_weekend",
+    "season_multiplier",
+    "event_multiplier",
+    "booking_velocity",
+    "price_sensitivity",
+    "purchase_frequency",
+    "conversion_rate"
+  ],
+  "features_categorical": [
+    "domain",
+    "customer_segment",
+    "season",
+    "special_event"
+  ],
+  "saved_at_timestamp": "2026-08-16 08:38:42 UTC",
+  "status": "trained_and_persisted"
+}
